@@ -93,7 +93,7 @@ public class Program
 {
     public static void Main()
     {
-        // Завдання 1: створюємо фігури через відповідні фабрики.
+        // Завдання 1
         ShapeFactory circleFactory = new CircleFactory();
         IShape circle = circleFactory.CreateShape();
         circle.Draw();
@@ -102,7 +102,7 @@ public class Program
         IShape rectangle = rectangleFactory.CreateShape();
         rectangle.Draw();
 
-        // Завдання 2: адаптер перетворює string у пару double.
+        // Завдання 2
         GeoLocation geoLocation = new GeoLocation();
         ICoordinatesService coordinatesService = new GeoLocationAdapter(geoLocation);
         var coordinates = coordinatesService.GetCoordinates();
